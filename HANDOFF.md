@@ -65,7 +65,8 @@ Todos os parâmetros estão no início da macro. Edite e execute de novo.
 | Item | Resultado |
 |---|---|
 | FreeCAD | 1.0.2 (freecadcmd) executou a macro sem erro |
-| Objetos | 3 da face + 19 do cubo; todos `isValid() = True`, 1 sólido cada |
+| Objetos | 19 (3 da face + 16 do cubo); todos `isValid() = True`, 1 sólido cada |
+| Reabertura do FCStd | Reaberto no FreeCAD 1.0.2; 19 objetos válidos |
 | FACE-002 fundida | Válida, 1 sólido, volume 320.550 mm³ |
 | Cubo fundido | Válido, 1 sólido, volume 8.538.758 mm³ |
 | STL impressão FACE-002 1:1 | Fechado (watertight), 1 corpo, 160 × 24 × 176 mm |
